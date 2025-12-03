@@ -1,6 +1,6 @@
 ## Real Estate Price Analysis in Poland-using R/python
 
-This educational project performs an advanced data analysis and machine learning study on Polish housing prices, demonstrating proficiency in **Python**  and **R**.
+Educational project performs an advanced data analysis and machine learning study on Polish housing prices, demonstrating proficiency in **Python**  and **R**.
 To build a robust predictive model and derive actionable insights into the primary factors driving real estate prices in major Polish cities.
 
 
@@ -37,6 +37,7 @@ This combined visual report summarizes the model's accuracy and identifies the m
 |:---|:---|
 | Predicted Price (PLN) | ~578,438 |
 | R-squared (R²) | ~0.68 |
+
 
 
 
